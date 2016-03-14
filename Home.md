@@ -2,6 +2,7 @@
 
 Building the Endurance   
 [Attaching the Rangers](https://github.com/JPLRepo/Endurance/wiki/Attaching-the-Rangers)   
+[Attaching the Landers](https://github.com/JPLRepo/Endurance/wiki/Attaching-the-Landers)     
 
 ## Placeholders (for expansion of the wiki)
 ## Parts:
