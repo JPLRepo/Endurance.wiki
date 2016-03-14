@@ -2,7 +2,8 @@
 
 ## Building the Endurance   
 [Attaching the Rangers](https://github.com/JPLRepo/Endurance/wiki/Attaching-the-Rangers)   
-[Attaching the Landers](https://github.com/JPLRepo/Endurance/wiki/Attaching-the-Landers)     
+[Attaching the Landers](https://github.com/JPLRepo/Endurance/wiki/Attaching-the-Landers)  
+[Attaching the Deployable Modules](https://github.com/JPLRepo/Endurance/wiki/Attaching-the-Deployable-Lab,-Habitat,-Cargo,-Assessment-Unit)   
 
 ## Placeholders (for expansion of the wiki)
 ## Parts:
