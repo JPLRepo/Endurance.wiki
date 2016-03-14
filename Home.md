@@ -1,6 +1,6 @@
 # Endurance (from Interstellar)
 
-Building the Endurance   
+## Building the Endurance   
 [Attaching the Rangers](https://github.com/JPLRepo/Endurance/wiki/Attaching-the-Rangers)   
 [Attaching the Landers](https://github.com/JPLRepo/Endurance/wiki/Attaching-the-Landers)     
 
