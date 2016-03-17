@@ -17,7 +17,7 @@ Habitat Assessment Unit
 
 [Lander](https://github.com/JPLRepo/Endurance/wiki/Lander)   
 [Lander VTOLs](https://github.com/JPLRepo/Endurance/wiki/Lander)   
-Ranger   
+[Ranger](https://github.com/JPLRepo/Endurance/wiki/Ranger)   
 Viper   
 
 ## Colony Parts:
