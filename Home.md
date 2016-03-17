@@ -12,7 +12,7 @@ Crew Cabin
 Logisitics   
 Engine Mount   
 Engine   
-Habitat Assessment Unit   
+[Habitat Assessment Unit](https://github.com/JPLRepo/Endurance/wiki/Habitat-Assessment-Unit)   
 
 [Lander](https://github.com/JPLRepo/Endurance/wiki/Lander)   
 [Lander VTOLs](https://github.com/JPLRepo/Endurance/wiki/Lander)   
