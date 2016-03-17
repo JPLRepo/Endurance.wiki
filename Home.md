@@ -20,7 +20,7 @@ Habitat Assessment Unit
 [Viper](https://github.com/JPLRepo/Endurance/wiki/Viper)  
 
 ## Colony Parts:
-Deployable Habitat   
+[Depolyable Habitat](https://github.com/JPLRepo/Endurance/wiki/Deployable-Habitat)  
 Deployable Science Lab   
 Flag Pole   
 Cargo Container   
