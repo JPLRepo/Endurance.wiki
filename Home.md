@@ -24,4 +24,4 @@ Engine
 [Deployable Science Lab](https://github.com/JPLRepo/Endurance/wiki/Deployable-Science-Lab)   
 Flag Pole   
 Cargo Container   
-Advanced Unpressurised Storage Cuboid   
+[Advanced Unpressurised Storage Cuboid](https://github.com/JPLRepo/Endurance/wiki/Advanced-Unpressurised-Storage-Cuboid)   
