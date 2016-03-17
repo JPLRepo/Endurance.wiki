@@ -15,8 +15,8 @@ Engine Mount
 Engine   
 Habitat Assessment Unit   
 
-Lander   
-Lander VTOLs   
+[Lander](https://github.com/JPLRepo/Endurance/wiki/Lander)   
+[Lander VTOLs](https://github.com/JPLRepo/Endurance/wiki/Lander)   
 Ranger   
 Viper   
 
